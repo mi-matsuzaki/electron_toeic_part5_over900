@@ -4,7 +4,20 @@
   "description": "",
   "main": "main.js",
   "scripts": {
-    "start": "electron ."
+    "start": "electron .",
+    "build": "electron-builder --mac dmg"
+  },
+  "build": {
+    "appId": "com.electron.toeic-part5-over900",
+    "productName": "TOEIC Part5 Over900",
+    "files": [
+      "**/*",
+      "!node_modules/.cache/**"
+    ],
+    "mac": {
+      "target": "dmg",
+      "category": "public.app-category.education"
+    }
   },
   "keywords": [],
   "author": "",
@@ -12,6 +25,7 @@
   "type": "commonjs",
   "devDependencies": {
     "electron": "^42.4.1",
+    "electron-builder": "^26.15.3",
     "playwright-core": "^1.61.0"
   }
 }
