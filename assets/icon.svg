@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#16213e;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffd700;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ffaa00;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#4fc3f7;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0288d1;stop-opacity:1" />
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="4" stdDeviation="12" flood-color="#000000" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+
+  <!-- Background with rounded corners -->
+  <rect width="1024" height="1024" rx="200" ry="200" fill="url(#bg)"/>
+
+  <!-- Subtle grid pattern -->
+  <rect width="1024" height="1024" rx="200" ry="200" fill="none" stroke="#ffffff" stroke-width="0" opacity="0.03"/>
+
+  <!-- Decorative circles -->
+  <circle cx="100" cy="100" r="200" fill="#4fc3f7" opacity="0.04"/>
+  <circle cx="924" cy="924" r="250" fill="#ffd700" opacity="0.04"/>
+
+  <!-- Book shape -->
+  <g filter="url(#shadow)">
+    <!-- Book spine -->
+    <rect x="270" y="200" width="60" height="480" rx="8" fill="#0a3d62"/>
+    <!-- Book body -->
+    <rect x="320" y="200" width="420" height="480" rx="12" fill="#1e4d8c"/>
+    <!-- Book pages edge -->
+    <rect x="320" y="200" width="420" height="480" rx="12" fill="none" stroke="#4fc3f7" stroke-width="3" opacity="0.3"/>
+    <!-- Page lines -->
+    <line x1="360" y1="300" x2="700" y2="300" stroke="#4fc3f7" stroke-width="3" opacity="0.25" stroke-linecap="round"/>
+    <line x1="360" y1="340" x2="680" y2="340" stroke="#4fc3f7" stroke-width="3" opacity="0.25" stroke-linecap="round"/>
+    <line x1="360" y1="380" x2="690" y2="380" stroke="#4fc3f7" stroke-width="3" opacity="0.2" stroke-linecap="round"/>
+    <!-- Book highlight -->
+    <rect x="320" y="200" width="420" height="60" rx="12" fill="#2563ab" opacity="0.5"/>
+  </g>
+
+  <!-- 900 text - main element -->
+  <g filter="url(#glow)">
+    <text
+      x="512"
+      y="580"
+      font-family="'Arial Black', 'Helvetica Neue', Arial, sans-serif"
+      font-size="220"
+      font-weight="900"
+      text-anchor="middle"
+      fill="url(#gold)"
+      letter-spacing="-8"
+    >900</text>
+  </g>
+
+  <!-- Score label -->
+  <rect x="342" y="610" width="340" height="52" rx="26" fill="url(#accent)" opacity="0.9"/>
+  <text
+    x="512"
+    y="648"
+    font-family="'Arial', 'Helvetica Neue', Arial, sans-serif"
+    font-size="30"
+    font-weight="700"
+    text-anchor="middle"
+    fill="#ffffff"
+    letter-spacing="4"
+  >SCORE TARGET</text>
+
+  <!-- TOEIC label at top -->
+  <text
+    x="512"
+    y="280"
+    font-family="'Arial Black', 'Helvetica Neue', Arial, sans-serif"
+    font-size="72"
+    font-weight="900"
+    text-anchor="middle"
+    fill="#ffffff"
+    opacity="0.95"
+    letter-spacing="10"
+  >TOEIC</text>
+
+  <!-- Part 5 label -->
+  <text
+    x="512"
+    y="350"
+    font-family="'Arial', 'Helvetica Neue', Arial, sans-serif"
+    font-size="38"
+    font-weight="600"
+    text-anchor="middle"
+    fill="#4fc3f7"
+    letter-spacing="6"
+  >PART 5</text>
+
+  <!-- Star accent -->
+  <g transform="translate(512, 750)" filter="url(#glow)">
+    <polygon points="0,-22 5,-8 20,-8 9,0 14,15 0,6 -14,15 -9,0 -20,-8 -5,-8"
+             fill="#ffd700" opacity="0.9"/>
+    <polygon points="50,-22 55,-8 70,-8 59,0 64,15 50,6 36,15 41,0 30,-8 45,-8"
+             fill="#ffd700" opacity="0.7"/>
+    <polygon points="-50,-22 -45,-8 -30,-8 -41,0 -36,15 -50,6 -64,15 -59,0 -70,-8 -55,-8"
+             fill="#ffd700" opacity="0.7"/>
+  </g>
+
+  <!-- Bottom decorative line -->
+  <rect x="200" y="840" width="624" height="4" rx="2" fill="url(#accent)" opacity="0.4"/>
+</svg>

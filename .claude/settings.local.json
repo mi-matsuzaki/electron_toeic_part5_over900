@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm init *)",
+      "Bash(npm install *)",
+      "Skill(run)",
+      "Bash(mkdir -p /tmp/shots)",
+      "Bash(tmux new-session *)",
+      "Bash(tmux kill-session *)",
+      "Bash(tmux send-keys *)",
+      "Bash(timeout 15 bash -c 'until tmux capture-pane -t toeic -p | grep -q \"driver>\"; do sleep 0.3; done')",
+      "Bash(brew install *)",
+      "Bash(git -C /Users/traconnect/jikken_files/electron_toeic_part5_over900 ls-files --cached node_modules)",
+      "Bash(git *)"
+    ]
+  }
+}

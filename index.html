@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'">
+  <title>TOEIC Part 5 - 900点突破</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <!-- Start Screen -->
+    <div id="start-screen" class="screen active">
+      <div class="hero">
+        <div class="badge">TOEIC 900+</div>
+        <h1>Part 5<br><span>Mastery Quiz</span></h1>
+        <p class="subtitle">900点突破を目指すPart 5 集中トレーニング</p>
+        <div class="stats-preview">
+          <div class="stat-item">
+            <span class="stat-num" id="total-questions-count">30</span>
+            <span class="stat-label">問題数</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num">900+</span>
+            <span class="stat-label">目標スコア</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num" id="best-score-display">--</span>
+            <span class="stat-label">ベストスコア</span>
+          </div>
+        </div>
+        <div class="mode-select">
+          <label>出題数:</label>
+          <select id="question-count-select">
+            <option value="10">10問</option>
+            <option value="20">20問</option>
+            <option value="30" selected>30問（全問）</option>
+          </select>
+        </div>
+        <button id="start-btn" class="btn btn-primary">クイズを開始する</button>
+      </div>
+    </div>
+
+    <!-- Quiz Screen -->
+    <div id="quiz-screen" class="screen">
+      <div class="quiz-header">
+        <div class="progress-info">
+          <span id="question-counter">問題 1 / 30</span>
+          <span id="category-tag" class="category-tag">文法</span>
+        </div>
+        <div class="progress-bar-wrap">
+          <div id="progress-bar" class="progress-bar"></div>
+        </div>
+        <div class="score-info">
+          <span>正解: <strong id="correct-count">0</strong></span>
+        </div>
+      </div>
+
+      <div class="question-area">
+        <p id="question-text" class="question-text"></p>
+      </div>
+
+      <div id="options-area" class="options-area"></div>
+
+      <div id="explanation-area" class="explanation-area hidden">
+        <div id="result-badge" class="result-badge"></div>
+        <div id="translation-box" class="translation-box">
+          <span class="translation-label">和訳</span>
+          <p id="translation-text"></p>
+        </div>
+        <div class="explanation-content">
+          <h3>解説</h3>
+          <p id="explanation-text"></p>
+          <div class="answer-info">
+            <span>正解: <strong id="correct-answer-text"></strong></span>
+          </div>
+        </div>
+        <button id="next-btn" class="btn btn-next">次の問題へ →</button>
+      </div>
+    </div>
+
+    <!-- Result Screen -->
+    <div id="result-screen" class="screen">
+      <div class="result-container">
+        <div id="result-trophy" class="result-trophy">🏆</div>
+        <h2>クイズ完了！</h2>
+        <div class="final-score">
+          <span id="final-score-display" class="score-big">0</span>
+          <span class="score-total"> / <span id="final-total">30</span></span>
+        </div>
+        <div id="score-percentage" class="score-percentage">0%</div>
+        <div id="score-message" class="score-message"></div>
+
+        <div class="result-breakdown">
+          <h3>カテゴリ別結果</h3>
+          <div id="category-breakdown"></div>
+        </div>
+
+        <div class="result-actions">
+          <button id="retry-btn" class="btn btn-secondary">もう一度挑戦</button>
+          <button id="home-btn" class="btn btn-primary">トップへ戻る</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="questions.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
